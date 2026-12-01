@@ -1,0 +1,39 @@
+{
+  "pose_name": "global_safe_pose",
+  "timestamp": "2026-11-19T15:13:07.911239+00:00",
+  "source_can": "can1",
+  "slave_joint_raw": [
+    2055,
+    114048,
+    -98890,
+    -4051,
+    959,
+    8133
+  ],
+  "slave_joint_deg": [
+    2.055,
+    114.048,
+    -98.89,
+    -4.051,
+    0.959,
+    8.133
+  ],
+  "slave_endpose_raw": [
+    489994,
+    17477,
+    325042,
+    160137,
+    78172,
+    161727
+  ],
+  "slave_endpose_mm_deg": {
+    "X_mm": 489.994,
+    "Y_mm": 17.477,
+    "Z_mm": 325.042,
+    "RX_deg": 160.137,
+    "RY_deg": 78.172,
+    "RZ_deg": 161.727
+  },
+  "sample_count": 10,
+  "sample_joint_spread_deg": 0.0
+}
