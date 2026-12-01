@@ -1,0 +1,119 @@
+{
+  "teach_reagent_grasp_pose_fixed": {
+    "pose_name": "teach_reagent_grasp_pose_fixed",
+    "timestamp": 1793797120.777574,
+    "marker_id": 0,
+    "source_can": "can1",
+    "slave_joint_raw": [
+      -582,
+      152685,
+      -118777,
+      2027,
+      55513,
+      864
+    ],
+    "slave_joint_deg": [
+      -0.582,
+      152.685,
+      -118.777,
+      2.027,
+      55.513,
+      0.864
+    ],
+    "slave_endpose_raw": {
+      "X_axis": 507622,
+      "Y_axis": -2507,
+      "Z_axis": 25802,
+      "RX_axis": 178133,
+      "RY_axis": 5532,
+      "RZ_axis": 177396
+    },
+    "slave_endpose_mm_deg": {
+      "X_mm": 507.622,
+      "Y_mm": -2.507,
+      "Z_mm": 25.802,
+      "RX_deg": 178.133,
+      "RY_deg": 5.532,
+      "RZ_deg": 177.396
+    },
+    "gripper": {
+      "open_mm": 60,
+      "close_mm": 10,
+      "effort": 1000
+    }
+  },
+  "teach_reagent_return_pose_id0": {
+    "type": "return_preinsert_pose",
+    "marker_id": 0,
+    "source_can": "can1",
+    "slave_joint_raw": [
+      11603,
+      130290,
+      -98136,
+      -2354,
+      60911,
+      24358
+    ],
+    "slave_joint_deg": [
+      11.603,
+      130.29,
+      -98.136,
+      -2.354,
+      60.911,
+      24.358
+    ],
+    "slave_endpose_raw": [
+      439794,
+      86971,
+      127696,
+      -178879,
+      2607,
+      168380
+    ],
+    "slave_endpose_mm_deg": {
+      "X_mm": 439.794,
+      "Y_mm": 86.971,
+      "Z_mm": 127.696,
+      "RX_deg": -178.879,
+      "RY_deg": 2.607,
+      "RZ_deg": 168.38
+    }
+  },
+  "teach_reagent_grasp_pose_id0": {
+    "pose_name": "teach_reagent_grasp_pose_id0",
+    "marker_id": 0,
+    "source_can": "can1",
+    "slave_joint_raw": [
+      11486,
+      142102,
+      -98279,
+      -2315,
+      50998,
+      14917
+    ],
+    "slave_joint_deg": [
+      11.486,
+      142.102,
+      -98.279,
+      -2.315,
+      50.998,
+      14.917
+    ],
+    "slave_endpose_raw": [
+      447443,
+      88010,
+      34991,
+      -178297,
+      615,
+      178032
+    ],
+    "slave_endpose_mm_deg": [
+      447.443,
+      88.01,
+      34.991,
+      -178.297,
+      0.615,
+      178.032
+    ]
+  }
+}
