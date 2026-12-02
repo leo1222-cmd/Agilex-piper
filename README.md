@@ -61,9 +61,8 @@ taught_full_grasp_poses.json     #示教数据文件，保存 ArUco 位姿、关
 - **[相机识别定位](Documents/README3.md)** - 详细介绍相机识别定位、夹爪夹取全流程
 - **[修改ID对应参数配置](Documents/README4.md)** - 介绍修改ID对应参数配置的方法
 
-## Quick Start
+## Quick Start -有线
 
-### 有线控制方案
 ### 0、确认主从CAN口
 
 依次插入CAN口，确认主从臂CAN口序号
@@ -101,10 +100,79 @@ python piper_operator_panel.py
 ```
 如果提示按 Enter 确认安全，则按 Enter 继续。
 
-### 无线控制方案
+## Quick Start -无线
+
 ### 0、启动主臂、从臂can口
+主臂上位机
 ```bash
+source ~/venvs/piper_dual/bin/activate
+sudo modprobe gs_usb
+ip -br link
 ```
+检查能否看见can0 DOWN，可以的话启动can口：
+```bash
+sudo ip link set can0 down
+sudo ip link set can0 type can bitrate 1000000
+sudo ip link set can0 txqueuelen 1000
+sudo ip link set can0 up
+```
+同理启动从臂上位机can口：
+```bash
+source ~/venvs/piper_dual/bin/activate
+sudo modprobe gs_usb
+ip -br link
+```
+然后:
+```bash
+sudo ip link set can0 down
+sudo ip link set can0 type can bitrate 100000
+sudo ip link set can0 txqueuelen 1000
+sudo ip link set can0 up
+```
+
+### 1、查看ip测试通信
+
+查看ip：
+```bash
+hostname -I
+```
+测试双向通信：
+```bash
+ping -c 10 ip
+```
+
+### 2、启动服务
+
+先启动从端，再启动主端，从臂终端：
+```bash
+source ~/venvs/piper_dual/bin/activate
+
+cd ~/piper1
+
+python -m wireless.slave_server \
+  --can can0 \
+  --master-ip 192.168.1.103
+```
+正常情况下应该看到类似：
+```bash
+[SERVER] Starting CAN worker
+[WORKER] Connecting PiPER on can0
+[CAMERA] Starting RealSense RGB 640x480@15
+[CAMERA] TCP preview listening on 0.0.0.0:5012
+[WORKER] CAN SDK connected
+```
+
+主臂终端：
+```bash
+source ~/venvs/piper_dual/bin/activate
+
+cd ~/piper1
+
+python wireless_master_panel.py \
+  --master-can can0 \
+  --slave-ip 192.168.1.102
+```
+
 
 
 ## 常见文件解决方案
