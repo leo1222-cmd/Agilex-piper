@@ -76,21 +76,34 @@ python teach_safe_pose.py
 
 ```bash
 拔出参数：pull
+
 distance_mm ：垂直向上拔出距离
+
 speed ：MOVE_L 拔出速度
+
 final_z_tol_mm ：最终拔出高度误差允许值
+
 max_xy_drift_mm ：拔出后 XY 漂移允许值
+
 max_rpy_drift_deg ：拔出后姿态误差允许值
+
 
 自动放回参数：return
 insert_mm ：垂直向下插入距离
+
 insert_speed ：MOVE_L 垂直插入速度
+
 retract_speed ：松开夹爪后的 MOVE_L 反向上撤速度
+
 approach_speed ：移动至插入准备位的 MOVE_J 速度
+
 
 夹爪参数：
 open_mm ：夹爪打开目标位置
+
 close_mm ：夹爪闭合目标位置
+
 gripper_effort ：夹爪控制力度参数
+
 close_wait_s ：闭合后等待时间
 ```
