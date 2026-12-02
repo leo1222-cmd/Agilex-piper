@@ -72,10 +72,8 @@ ip -br link
 ```
 检查能否看见can0 DOWN，可以的话启动can口：
 ```bash
-sudo ip link set can0 down
 sudo ip link set can0 type can bitrate 1000000
-sudo ip link set can0 txqueuelen 1000
-sudo ip link set can0 up
+sudo ip link set can0 txqueuelen 1000 up
 ```
 同理启动从臂上位机can口：
 ```bash
@@ -85,10 +83,8 @@ ip -br link
 ```
 随后:
 ```bash
-sudo ip link set can0 down
-sudo ip link set can0 type can bitrate 100000
-sudo ip link set can0 txqueuelen 1000
-sudo ip link set can0 up
+sudo ip link set can0 type can bitrate 1000000
+sudo ip link set can0 txqueuelen 1000 up
 ```
 
 ### 1、查看ip测试通信
