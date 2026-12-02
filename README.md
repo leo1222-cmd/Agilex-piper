@@ -122,7 +122,7 @@ source ~/venvs/piper_dual/bin/activate
 sudo modprobe gs_usb
 ip -br link
 ```
-然后:
+随后:
 ```bash
 sudo ip link set can0 down
 sudo ip link set can0 type can bitrate 100000
