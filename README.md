@@ -61,45 +61,6 @@ taught_full_grasp_poses.json     #示教数据文件，保存 ArUco 位姿、关
 - **[相机识别定位](Documents/README3.md)** - 详细介绍相机识别定位、夹爪夹取全流程
 - **[修改ID对应参数配置](Documents/README4.md)** - 介绍修改ID对应参数配置的方法
 
-## Quick Start -有线
-
-### 0、确认主从CAN口
-
-依次插入CAN口，确认主从臂CAN口序号
-```bash
-cd ~/piper
-source ~/venvs/piper_dual/bin/activate
-python ms.py find
-```
-
-### 1、启动 CAN
-
-系统初次开启或重启后 CAN 口未启动，需要先执行：
-```bash
-sudo ip link set can0 type can bitrate 1000000
-sudo ip link set can0 txqueuelen 1000 up
-sudo ip link set can1 type can bitrate 1000000
-sudo ip link set can1 txqueuelen 1000 up
-
-python ms.py find
-```
-
-检查 CAN 状态：
-```bash
-ip -br link
-ip -details link show can0
-ip -details link show can1
-```
-
-### 2、一键启动
-
-```bash
-cd ~/piper
-source ~/venvs/piper_dual/bin/activate
-python piper_operator_panel.py
-```
-如果提示按 Enter 确认安全，则按 Enter 继续。
-
 ## Quick Start -无线
 
 ### 0、启动主臂、从臂can口
@@ -173,7 +134,44 @@ python wireless_master_panel.py \
   --slave-ip 192.168.1.102
 ```
 
+## Quick Start -有线
 
+### 0、确认主从CAN口
+
+依次插入CAN口，确认主从臂CAN口序号
+```bash
+cd ~/piper
+source ~/venvs/piper_dual/bin/activate
+python ms.py find
+```
+
+### 1、启动 CAN
+
+系统初次开启或重启后 CAN 口未启动，需要先执行：
+```bash
+sudo ip link set can0 type can bitrate 1000000
+sudo ip link set can0 txqueuelen 1000 up
+sudo ip link set can1 type can bitrate 1000000
+sudo ip link set can1 txqueuelen 1000 up
+
+python ms.py find
+```
+
+检查 CAN 状态：
+```bash
+ip -br link
+ip -details link show can0
+ip -details link show can1
+```
+
+### 2、一键启动
+
+```bash
+cd ~/piper
+source ~/venvs/piper_dual/bin/activate
+python piper_operator_panel.py
+```
+如果提示按 Enter 确认安全，则按 Enter 继续。
 
 ## 常见文件解决方案
 
