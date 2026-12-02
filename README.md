@@ -63,7 +63,7 @@ taught_full_grasp_poses.json     #示教数据文件，保存 ArUco 位姿、关
 
 ## Quick Start
 
-###有线控制方案
+### 有线控制方案
 ### 0、确认主从CAN口
 
 依次插入CAN口，确认主从臂CAN口序号
@@ -101,7 +101,10 @@ python piper_operator_panel.py
 ```
 如果提示按 Enter 确认安全，则按 Enter 继续。
 
-###无线控制方案
+### 无线控制方案
+### 0、启动主臂、从臂can口
+```bash
+```
 
 
 ## 常见文件解决方案
